@@ -1,0 +1,38 @@
+To capture terminal screenshot, run:
+
+```bash
+cd 02_数据处理/pipeline_v2
+python run_agent.py --doc BUILDING_RESIDENTIAL
+```
+
+Expected output (screenshot this):
+
+============================================================
+Agent 启动: 从5份建筑行业标准中智能出题...
+文档: BUILDING_RESIDENTIAL
+可用工具: 6 个
+============================================================
+
+[Round 1] 思考中...
+  我需要先加载5个数据源的标准条文，这是所有后续步骤的基础。
+  → 调用工具: load_document({})
+  ← OK: 加载完成: 2张表, 27个正文块
+
+[Round 2] 思考中...
+  文档已加载，需要分析结构特征和表格模式类型。
+  → 调用工具: profile_structure({})
+  ← OK: 修复0处, 检测到2张表, 标题深度=2
+
+[Round 3] 思考中...
+  ★ 前置步骤完成，调用核心出题工具 generate_exam！
+  从5份标准(138条)中生成50道题目(25选择+20判断+5主观)...
+  → 调用工具: generate_exam({})
+  ← OK: AI出题完成！从5份标准(138条)中生成50道题目
+
+[Round 4] 思考中...
+  出题成功，汇总成果并生成最终报告...
+  → 调用工具: final_report({})
+  ← OK: 最终报告已生成: 20个文件
+
+总轮数: 4
+已完成: load_document, profile_structure, generate_exam, final_report
