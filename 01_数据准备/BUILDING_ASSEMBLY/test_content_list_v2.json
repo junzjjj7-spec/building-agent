@@ -1,0 +1,388 @@
+[
+  [
+    {
+      "type": "title",
+      "content": {
+        "title_content": [
+          {
+            "type": "text",
+            "content": "JGJ/T 494-2022 装配式住宅设计选型标准 — 3 基本规定"
+          }
+        ],
+        "level": 1
+      },
+      "bbox": [
+        150,
+        100,
+        800,
+        135
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "3.0.1 装配式住宅应采用设计选型方法，基于通用部品部件，遵循：实现住宅性能目标、系统集成理念统筹各专业协同、工业化建造思维进行全过程协调、少规格多组合原则。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        150,
+        870,
+        195
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "3.0.3 设计选型内容包括：技术体系/技术选型和系统集成设计；部品部件及接口的设计选型和产品集成设计；结合生产/储存/组装/安装实际进行设计优化。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        205,
+        870,
+        250
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "3.0.5 整体设计图纸可采用标志尺寸；制作/组装/安装详图宜采用制作尺寸，且应有明确统一的定位线或基准面。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        260,
+        870,
+        305
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "3.0.6 接口设计选型：接口性能应满足建筑性能要求；接口尺寸应考虑制作安装允许偏差及组装方式，具备容差能力；需检修更换的部品接口应符合可逆安装要求。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        315,
+        870,
+        360
+      ]
+    }
+  ],
+  [
+    {
+      "type": "title",
+      "content": {
+        "title_content": [
+          {
+            "type": "text",
+            "content": "JGJ/T 494-2022 装配式住宅设计选型标准 — 4 建筑设计"
+          }
+        ],
+        "level": 1
+      },
+      "bbox": [
+        150,
+        100,
+        800,
+        135
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "4.1.1 装配式住宅建筑设计应符合现行国家标准《住宅设计规范》GB 50096的规定。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        150,
+        870,
+        195
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "4.2.1 住宅平面设计宜采用大空间布置方式，承重墙肢宜规整对齐，减少凹凸变化。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        205,
+        870,
+        250
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "4.2.3 厨房和卫生间宜采用标准化模块设计，尺寸应符合模数协调要求。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        260,
+        870,
+        305
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "4.3.1 建筑立面宜采用标准化、模块化的外墙围护系统，应考虑安装、更换和维修的便利性。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        315,
+        870,
+        360
+      ]
+    }
+  ],
+  [
+    {
+      "type": "title",
+      "content": {
+        "title_content": [
+          {
+            "type": "text",
+            "content": "JGJ/T 494-2022 装配式住宅设计选型标准 — 5 结构系统"
+          }
+        ],
+        "level": 1
+      },
+      "bbox": [
+        150,
+        100,
+        800,
+        135
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.1.2 结构技术体系应具有部件连接的成套技术，连接技术应安全可靠、质量可控、配套完整、操作简便。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        150,
+        870,
+        195
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.1.4 结构部件的设计选型应同时确定部件之间的接口做法；宜选用集成外围护/设备管线/内装修的通用部件；充分考虑生产/运输/存放/吊装可行性。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        205,
+        870,
+        250
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.2.1 装配式混凝土结构应选择受力合理、连接可靠、施工便捷的技术体系。全预制剪力墙竖向钢筋连接技术包括：套筒灌浆连接、浆锚搭接、机械连接。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        260,
+        870,
+        305
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.2.2 剪力墙厚度不宜小于200mm，宜为50mm整数倍；外墙板宽度以1-2个功能空间为标志尺寸，高度以层高为标志尺寸；严寒寒冷地区宜采用预制夹芯保温墙板。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        315,
+        870,
+        360
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.2.3 装配整体式混凝土框架结构：柱截面宜为100mm整数倍，梁宽宜为100mm整数倍、梁高宜为50mm整数倍；宜选用大直径钢筋/大间距连接。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        370,
+        870,
+        415
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.2.4 楼盖结构：跨度>3m采用桁架钢筋混凝土底板，>6m采用预应力混凝土底板，<3m可不带桁架钢筋；宜选用周边不出筋的预制底板。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        425,
+        870,
+        470
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.2.5 预制混凝土楼梯：同一住宅项目层高相同时标准层楼梯构件应为一种通用部件。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        480,
+        870,
+        525
+      ]
+    }
+  ],
+  [
+    {
+      "type": "title",
+      "content": {
+        "title_content": [
+          {
+            "type": "text",
+            "content": "JGJ/T 494-2022 装配式住宅设计选型标准 — 6 外围护系统"
+          }
+        ],
+        "level": 1
+      },
+      "bbox": [
+        150,
+        100,
+        800,
+        135
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "6.1.1 外围护系统包括外墙板、外门窗、幕墙、遮阳设施等，应与主体结构可靠连接。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        150,
+        870,
+        195
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "6.2.1 预制外墙板接缝应采用材料防水和构造防水相结合的措施，防水密封胶使用寿命不应低于15年。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        205,
+        870,
+        250
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "6.2.3 外门窗与预制外墙板宜采用工厂一体化集成安装，提高安装精度和防水性能。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        260,
+        870,
+        305
+      ]
+    }
+  ]
+]

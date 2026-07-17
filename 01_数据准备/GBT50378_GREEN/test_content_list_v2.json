@@ -1,0 +1,615 @@
+[
+  [
+    {
+      "type": "title",
+      "content": {
+        "title_content": [
+          {
+            "type": "text",
+            "content": "GB/T 50378-2019 绿色建筑评价标准（2024年修订版） — 4 安全耐久"
+          }
+        ],
+        "level": 1
+      },
+      "bbox": [
+        150,
+        100,
+        800,
+        135
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "4.1.1 场地应避开滑坡、泥石流等地质危险地段，易发生洪涝地区应有可靠的防洪涝基础设施。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        150,
+        870,
+        195
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "4.1.2 建筑结构应满足承载力和建筑使用功能要求。围护结构应满足安全、耐久和防护要求。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        205,
+        870,
+        250
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "4.1.3 外遮阳、太阳能设施、空调室外机位等外部设施应与主体结构统一设计施工。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        260,
+        870,
+        305
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "4.1.6 卫生间、浴室地面应设置防水层，墙面、顶棚应设置防潮层。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        315,
+        870,
+        360
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "4.2.1 采用基于性能的抗震设计并合理提高抗震性能，满分10分。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        370,
+        870,
+        415
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "4.2.2 采取保障人员安全的防护措施：提高阳台、外窗、防护栏杆安全水平(5分)；出入口设防脱落措施(5分)；利用场地形成降低坠物风险的缓冲区(5分)。满分15分。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        425,
+        870,
+        470
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "4.2.4 室内外地面设置防滑措施：建筑出入口、公共走廊、厨房、浴室防滑等级不低于Bd/Bw级(3分)；活动场所达Ad/Aw级(4分)；坡道楼梯达Ad/Aw级并采用防滑构造(3分)。满分10分。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        480,
+        870,
+        525
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "4.2.6 提升建筑适变性：通用开放灵活可变空间设计(7分)；结构与管线分离(7分)；采用与功能变化相适应的设备控制方式(4分)。满分18分。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        535,
+        870,
+        580
+      ]
+    }
+  ],
+  [
+    {
+      "type": "title",
+      "content": {
+        "title_content": [
+          {
+            "type": "text",
+            "content": "GB/T 50378-2019 绿色建筑评价标准（2024年修订版） — 5 健康舒适"
+          }
+        ],
+        "level": 1
+      },
+      "bbox": [
+        150,
+        100,
+        800,
+        135
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.1.1 室内空气中氨、甲醛、苯、TVOC、氡等污染物浓度应符合GB/T 18883规定。室内和主出入口禁止吸烟。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        150,
+        870,
+        195
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.1.4 主要功能房间室内噪声级和隔声性能应满足GB 50118低限要求。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        205,
+        870,
+        250
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.1.9 地下车库应设置与排风设备联动的一氧化碳浓度监测装置。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        260,
+        870,
+        305
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.2.1 氨、甲醛、苯、TVOC、氡浓度低于国标限值10%(3分)，低于20%(6分)；室内PM2.5年均≤25μg/m³且PM10≤50μg/m³(6分)。满分12分。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        315,
+        870,
+        360
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.2.6 优化室内声环境：噪声级达低限与高要求标准限值平均值(4分)；达高要求标准限值(8分)。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        370,
+        870,
+        415
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.2.7 隔声性能：空气声达低限与高要求平均值(3分)或高要求(5分)；撞击声达低限与高要求平均值(3分)或高要求(5分)。满分10分。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        425,
+        870,
+        470
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.2.8 天然采光：住宅主要空间≥60%面积采光照度≥300lx时数≥8h/d(9分)；公共建筑内区达标率≥60%(3分)+地下空间采光≥10%(3分)。满分12分。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        480,
+        870,
+        525
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.2.11 设置可调节遮阳设施改善室内热舒适，按遮阳面积占外窗透明部分比例评分(9分)。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        535,
+        870,
+        580
+      ]
+    }
+  ],
+  [
+    {
+      "type": "title",
+      "content": {
+        "title_content": [
+          {
+            "type": "text",
+            "content": "GB/T 50378-2019 绿色建筑评价标准（2024年修订版） — 6 生活便利"
+          }
+        ],
+        "level": 1
+      },
+      "bbox": [
+        150,
+        100,
+        800,
+        135
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "6.1.1 停车场应具有电动汽车充电设施或具备安装条件。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        150,
+        870,
+        195
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "6.2.1 场地与公共交通站点联系便捷，出入口步行≤500m至公交站或≤800m至轨道交通站。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        205,
+        870,
+        250
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "6.2.2 周边500m范围内可达≥5种公共服务设施（教育/医疗/商业/文体/金融）。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        260,
+        870,
+        305
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "6.2.6 建筑室内公共区域阳角采用圆角处理，设安全抓杆或扶手。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        315,
+        870,
+        360
+      ]
+    }
+  ],
+  [
+    {
+      "type": "title",
+      "content": {
+        "title_content": [
+          {
+            "type": "text",
+            "content": "GB/T 50378-2019 绿色建筑评价标准（2024年修订版） — 7 资源节约"
+          }
+        ],
+        "level": 1
+      },
+      "bbox": [
+        150,
+        100,
+        800,
+        135
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "7.2.1 围护结构热工性能比国标提高20%或建筑空调采暖负荷降低15%(30分)。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        150,
+        870,
+        195
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "7.2.2 太阳能/地源热泵等可再生能源提供生活热水比例≥80%(15分)。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        205,
+        870,
+        250
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "7.2.3 全部卫生器具用水效率等级达到2级及以上(15分)。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        260,
+        870,
+        305
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "7.2.4 绿色建材使用比例达到30%(6分)，达到50%(10分)，达到70%(15分)。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        315,
+        870,
+        360
+      ]
+    }
+  ],
+  [
+    {
+      "type": "title",
+      "content": {
+        "title_content": [
+          {
+            "type": "text",
+            "content": "GB/T 50378-2019 绿色建筑评价标准（2024年修订版） — 8 环境宜居"
+          }
+        ],
+        "level": 1
+      },
+      "bbox": [
+        150,
+        100,
+        800,
+        135
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "8.2.1 绿地率达规划要求，复层绿化面积占比≥60%(12分)。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        150,
+        870,
+        195
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "8.2.2 场地热岛强度≤1.5℃或室外遮阴面积达标(10分)。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        205,
+        870,
+        250
+      ]
+    }
+  ],
+  [
+    {
+      "type": "title",
+      "content": {
+        "title_content": [
+          {
+            "type": "text",
+            "content": "GB/T 50378-2019 绿色建筑评价标准（2024年修订版） — 9 提高与创新"
+          }
+        ],
+        "level": 1
+      },
+      "bbox": [
+        150,
+        100,
+        800,
+        135
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "9.1.1 规划设计、施工、运维全生命周期应用BIM技术(10分)。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        150,
+        870,
+        195
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "9.1.2 装配率≥50%或达到AA级及以上(5分)。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        205,
+        870,
+        250
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "9.1.3 获省级及以上绿色施工示范工程(5分)。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        260,
+        870,
+        305
+      ]
+    }
+  ]
+]

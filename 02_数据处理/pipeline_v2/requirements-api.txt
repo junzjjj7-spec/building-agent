@@ -1,0 +1,5 @@
+# FastAPI 薄封装（api/）所需依赖。核心管道（stages/、builders/ 等）本身
+# 不依赖这些包——只有 api/main.py 及其测试用得到。
+fastapi
+uvicorn[standard]
+httpx  # tests/test_api.py 里 fastapi.testclient.TestClient 需要

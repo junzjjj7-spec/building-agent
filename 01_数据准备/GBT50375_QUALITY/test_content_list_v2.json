@@ -1,0 +1,686 @@
+[
+  [
+    {
+      "type": "title",
+      "content": {
+        "title_content": [
+          {
+            "type": "text",
+            "content": "GB/T 50375-2016 建筑工程施工质量评价标准 — 3 基本规定"
+          }
+        ],
+        "level": 1
+      },
+      "bbox": [
+        150,
+        100,
+        800,
+        135
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "3.1.1 建筑工程施工质量评价应在工程质量验收合格的基础上进行。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        150,
+        870,
+        195
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "3.1.2 评价通过抽查方式进行，重点对原材料、构配件、设备质量控制和施工工序管理进行核查。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        205,
+        870,
+        250
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "3.2.1 施工质量评价分为六个部分：地基与基础工程、主体结构工程、屋面工程、装饰装修工程、安装工程、建筑节能工程。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        260,
+        870,
+        305
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "3.2.2 各评价部分根据工作量及重要程度赋予权重——地基基础15%、主体结构30%、屋面8%、装饰装修15%、安装22%、节能10%。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        315,
+        870,
+        360
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "3.2.3 每个评价部分包含四个评价项目：性能检测、质量记录、允许偏差、观感质量。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        370,
+        870,
+        415
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "3.3.1 检查结果分两档：一档取100%分值，二档取70%分值。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        425,
+        870,
+        470
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "3.3.2 结构工程评分Ps = A(地基基础权重实得分) + B(主体结构权重实得分)。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        480,
+        870,
+        525
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "3.3.3 单位工程评分Pc = Ps + C(屋面) + D(装饰) + E(安装) + F(节能) + G(附加分)。综合评分≥85分评为优良工程。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        535,
+        870,
+        580
+      ]
+    }
+  ],
+  [
+    {
+      "type": "title",
+      "content": {
+        "title_content": [
+          {
+            "type": "text",
+            "content": "GB/T 50375-2016 建筑工程施工质量评价标准 — 4 地基与基础工程质量评价"
+          }
+        ],
+        "level": 1
+      },
+      "bbox": [
+        150,
+        100,
+        800,
+        135
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "4.1 性能检测(35分)：检测指标一次达设计要求及规范为一档(100%分值)，经处理后达标为二档(70%分值)。检查方法：核查性能检测报告。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        150,
+        870,
+        195
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "4.2 质量记录(35分)：材料合格证/进场验收/复试报告(钢筋、水泥、防水材料等)；施工记录(地基处理/验槽/桩基施工记录)；施工试验(配合比/强度/压实系数等)。资料完整为一档，基本完整为二档。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        205,
+        870,
+        250
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "4.3 允许偏差(20分)：随机抽取5个检验批。90%及以上测点达规范为一档，80%~90%为二档。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        260,
+        870,
+        305
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "4.4 观感质量(10分)：90%及以上检查点评为\"好\"为一档，80%~90%为二档。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        315,
+        870,
+        360
+      ]
+    }
+  ],
+  [
+    {
+      "type": "title",
+      "content": {
+        "title_content": [
+          {
+            "type": "text",
+            "content": "GB/T 50375-2016 建筑工程施工质量评价标准 — 5 主体结构工程质量评价"
+          }
+        ],
+        "level": 1
+      },
+      "bbox": [
+        150,
+        100,
+        800,
+        135
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.1 混凝土结构工程(40分)：含性能检测(混凝土强度回弹/碳化深度)、质量记录(钢筋隐蔽/配合比/试块报告)、允许偏差(轴线/标高/垂直度)、观感质量(外观缺陷/露筋/蜂窝)。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        150,
+        870,
+        195
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.2 钢结构工程(30分)：性能检测(焊缝探伤/高强螺栓扭矩)、质量记录(钢材合格证/焊接工艺评定)、允许偏差(垂直度/弯曲矢高)、观感质量(涂层/焊渣清除)。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        205,
+        870,
+        250
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "5.3 砌体结构工程(20分)：性能检测(砂浆强度/构造柱连接)、质量记录(砖合格证/砂浆配合比)、允许偏差(轴线位移/垂直度/平整度)、观感质量(灰缝/错缝)。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        260,
+        870,
+        305
+      ]
+    }
+  ],
+  [
+    {
+      "type": "title",
+      "content": {
+        "title_content": [
+          {
+            "type": "text",
+            "content": "GB/T 50375-2016 建筑工程施工质量评价标准 — 6 屋面工程质量评价"
+          }
+        ],
+        "level": 1
+      },
+      "bbox": [
+        150,
+        100,
+        800,
+        135
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "6.1 性能检测(30分)：屋面淋水/蓄水试验不渗不漏为一档。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        150,
+        870,
+        195
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "6.2 质量记录(35分)：防水材料合格证/复试报告；找平层/保温层/防水层施工记录及隐蔽验收记录。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        205,
+        870,
+        250
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "6.3 允许偏差(25分)：找平层平整度、保温层厚度、天沟纵坡等测点达标率。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        260,
+        870,
+        305
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "6.4 观感质量(10分)：防水层搭接/收头处理/排气道设置/细部构造处理。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        315,
+        870,
+        360
+      ]
+    }
+  ],
+  [
+    {
+      "type": "title",
+      "content": {
+        "title_content": [
+          {
+            "type": "text",
+            "content": "GB/T 50375-2016 建筑工程施工质量评价标准 — 7 装饰装修工程质量评价"
+          }
+        ],
+        "level": 1
+      },
+      "bbox": [
+        150,
+        100,
+        800,
+        135
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "7.1 性能检测(25分)：外窗气密性/水密性/抗风压性能检测；饰面砖粘结强度检测。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        150,
+        870,
+        195
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "7.2 质量记录(30分)：装饰材料合格证/环保检测报告；抹灰/涂饰/幕墙/吊顶施工记录。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        205,
+        870,
+        250
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "7.3 允许偏差(30分)：抹灰平整度/立面垂直度/阴阳角方正度；地砖空鼓率/接缝高低差。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        260,
+        870,
+        305
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "7.4 观感质量(15分)：涂饰色泽均匀/无流坠起皮；墙纸粘贴平整/无气泡；吊顶牢固/无裂缝。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        315,
+        870,
+        360
+      ]
+    }
+  ],
+  [
+    {
+      "type": "title",
+      "content": {
+        "title_content": [
+          {
+            "type": "text",
+            "content": "GB/T 50375-2016 建筑工程施工质量评价标准 — 8 安装工程质量评价"
+          }
+        ],
+        "level": 1
+      },
+      "bbox": [
+        150,
+        100,
+        800,
+        135
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "8.1 给排水及供暖(35分)：管道严密性试验/通球试验；阀门强度和严密性试验。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        150,
+        870,
+        195
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "8.2 电气(35分)：绝缘电阻测试/接地电阻测试/剩余电流保护器动作测试。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        205,
+        870,
+        250
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "8.3 通风与空调(35分)：风管漏风量测试/制冷系统气密性试验/系统联合试运转。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        260,
+        870,
+        305
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "8.4 电梯(35分)：电梯运行试验/平层精度/安全装置有效性。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        315,
+        870,
+        360
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "8.5 智能建筑(35分)：综合布线/安防系统/消防报警系统功能测试。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        370,
+        870,
+        415
+      ]
+    }
+  ],
+  [
+    {
+      "type": "title",
+      "content": {
+        "title_content": [
+          {
+            "type": "text",
+            "content": "GB/T 50375-2016 建筑工程施工质量评价标准 — 9 建筑节能工程质量评价"
+          }
+        ],
+        "level": 1
+      },
+      "bbox": [
+        150,
+        100,
+        800,
+        135
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "9.1 性能检测(40分)：围护结构热工性能检测(传热系数/气密性)；供暖/通风/空调系统能效检测。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        150,
+        870,
+        195
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "9.2 质量记录(30分)：节能材料合格证/复试报告(保温材料导热系数/密度/燃烧性能)；施工记录及隐蔽验收。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        205,
+        870,
+        250
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "9.3 允许偏差(20分)：保温层厚度偏差/平整度；门窗框与墙体间隙密封。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        260,
+        870,
+        305
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "paragraph_content": [
+          {
+            "type": "text",
+            "content": "9.4 观感质量(10分)：保温层铺装密实/无破损；密封胶条连续饱满。"
+          }
+        ]
+      },
+      "bbox": [
+        120,
+        315,
+        870,
+        360
+      ]
+    }
+  ]
+]

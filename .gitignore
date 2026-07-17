@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Agent output
+output_agent/
+output_all/
+
+# Sensitive
+.env
+.env.*
+
+# Test artifacts
+.pytest_cache/
+.test_tmp_*
+
+# Temp scripts
+generate_data.py
+generate_5_sources.py
+
+# Python cache
+*.pyc
